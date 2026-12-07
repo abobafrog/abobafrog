@@ -1,46 +1,47 @@
-![abobafrog — Build. Automate. Connect.](assets/header.svg)
+<h1 align="center">Hey, I'm abobafrog 👋</h1>
+
+<div align="center">
+  <img src="assets/banner.jpg" width="100%" alt="A quiet afternoon with cats and a little frog" />
+</div>
+
+<h3 align="center">Systems / Native developer · Rust &amp; Swift</h3>
 
 <p align="center">
-<a href="https://github.com/abobafrog/orium">ORIUM</a> ·
-<a href="https://github.com/abobafrog/orium-releases">Downloads</a> ·
-<a href="https://github.com/abobafrog/orium/blob/main/ARCHITECTURE.md">Architecture</a> ·
-<a href="https://github.com/abobafrog?tab=repositories">Repositories</a>
+  I build <b>native apps and developer tools</b> with Rust, Swift and Python.
+  My current work brings together SSH connections, terminals, local web projects
+  and monitoring — the tools that keep a remote workspace useful.
 </p>
 
-### Привет, я abobafrog
-
-Создаю инструменты на стыке **системного кода, нативных интерфейсов и автоматизации**. Мне интересно, как связать удобный интерфейс с реальными процессами, сетью и данными под ним.
-
-Сейчас основной открытый проект — **[ORIUM](https://github.com/abobafrog/orium)**: рабочее пространство на iPhone для своего компьютера. Терминал, локальные веб-проекты и мониторинг поверх SSH с проверкой ключа хоста.
-
-### В фокусе
-
-| Направление | Над чем работаю |
-|---|---|
-| Systems | Rust, асинхронный I/O, SSH и ограниченные ресурсы |
-| Native | SwiftUI, macOS/iOS, терминал и встроенный браузер |
-| Automation | Python и shell-инструменты, сборки и проверяемые установщики |
-| Observability | Реальные метрики, история и понятные границы измерений |
-
-### ORIUM · Beyond distance.
-
-[![ORIUM — native remote workspace](assets/orium.svg)](https://github.com/abobafrog/orium)
-
-**Своя рабочая среда — с собой.** Подключиться к tmux, открыть localhost-проект, посмотреть состояние host и продолжить работу после разрыва связи. Direct LAN или свой relay, одна модель доверия SSH.
-
-[Русский README](https://github.com/abobafrog/orium#readme) · [English](https://github.com/abobafrog/orium/blob/main/README.en.md) · [Архитектура](https://github.com/abobafrog/orium/blob/main/ARCHITECTURE.md) · [Измерения](https://github.com/abobafrog/orium/blob/main/PERFORMANCE.md) · [Установщики](https://github.com/abobafrog/orium-releases)
-
-> Developer alpha. В репозитории отдельно отмечены реализованные функции, локальные проверки и сценарии, которым ещё нужна приёмка на устройствах.
-
-### Инструменты
-
-<p>
-<img alt="Rust" src="https://img.shields.io/badge/Rust-172235?style=for-the-badge&amp;logo=rust&amp;logoColor=efc9aa" />
-<img alt="Swift" src="https://img.shields.io/badge/Swift-172235?style=for-the-badge&amp;logo=swift&amp;logoColor=f5a181" />
-<img alt="Python" src="https://img.shields.io/badge/Python-172235?style=for-the-badge&amp;logo=python&amp;logoColor=a6c9ef" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-172235?style=for-the-badge&amp;logo=typescript&amp;logoColor=95bceb" />
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-172235?style=for-the-badge&amp;logo=sqlite&amp;logoColor=a6c9ef" />
-<img alt="Git" src="https://img.shields.io/badge/Git-172235?style=for-the-badge&amp;logo=git&amp;logoColor=f5a181" />
+<p align="center">
+  I work across the interface and system layers: <b>async I/O, FFI, native UI</b>,
+  and the build tools around them. I care about clear module boundaries,
+  explicit permissions, and knowing what a system actually does when a connection breaks.
 </p>
 
-<sub>Native interfaces. Systems underneath. Useful tools in between.</sub>
+<p align="center">
+  Currently building <b><a href="https://github.com/abobafrog/orium">ORIUM</a></b> —
+  an open-source workspace that brings your computer to your iPhone.
+</p>
+
+<br/>
+
+<h3 align="center">programming languages &amp; tools</h3>
+
+<p align="center">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" />
+</p>
+
+<br/>
+
+<h3 align="center">find me</h3>
+
+<p align="center">
+  <a href="https://github.com/abobafrog?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-abobafrog-181717?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://github.com/abobafrog/orium"><img alt="ORIUM" src="https://img.shields.io/badge/ORIUM-open%20source-586F91?style=flat-square" /></a>
+</p>
+
+<p align="center"><sub>Thanks for stopping by ✦</sub></p>
