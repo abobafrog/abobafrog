@@ -8,5 +8,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/abobafrog/orium">Хай я B2B SAAS AI VibeCode Cringe hyper mega super analyze rust python eel 3d maxs developer
+  Хай я B2B SAAS AI VibeCode Cringe hyper mega super analyze rust python eel 3d maxs developer
 </p>
